@@ -8,6 +8,14 @@
 - 관심 분야: AI 활용 서비스, 웹 프로토타입, 데이터 분석
 - **멋쟁이사자처럼 2026 AI 바이브톤 우수상** — 4인 팀 웹서비스 ‘슬쩍’
 
+## 프로젝트 미리보기
+
+| [Vwego · 일행 차량의 경로 공유](https://github.com/kys111245-lang/Car-pairing_Vwego) | [Fairy · 근거를 보여 주는 게임 검색](https://github.com/kys111245-lang/fairy-game-rag) |
+| --- | --- |
+| [![두 차의 경로와 도착 시간이 함께 보이는 Pleos 차량 화면](https://raw.githubusercontent.com/kys111245-lang/kys111245-lang/main/assets/vwego.webp)](https://github.com/kys111245-lang/Car-pairing_Vwego/blob/master/docs/portfolio/demo.mp4) | [![게임과 질문, 검색 자료를 고르는 Fairy 화면](https://raw.githubusercontent.com/kys111245-lang/kys111245-lang/main/assets/fairy.webp)](https://github.com/kys111245-lang/fairy-game-rag#readme) |
+| 현대차 공모전 **PLAI 3인 팀 · 기획·개발·시연**. 앞차가 장소를 바꾸면 뒤차는 새 목적지 이름을 보고 경로를 바꿀지 결정합니다. | **SSAFY AI 코어 프로젝트**. 게임 120개에서 자료를 찾고 답변에 원문을 연결합니다. 한 게임의 질문 5개로 자료 유무에 따른 답을 비교했습니다. |
+| [63초 영상](https://github.com/kys111245-lang/Car-pairing_Vwego/blob/master/docs/portfolio/demo.mp4) · [기획 노트·Figma](https://github.com/kys111245-lang/Car-pairing_Vwego/tree/master/docs/portfolio) · [차량 앱 코드](https://github.com/kys111245-lang/Car-pairing_Vwego/tree/master/app) | [RAG 설계](https://github.com/kys111245-lang/fairy-game-rag/blob/main/docs/design/pipeline.md) · [검색 코드](https://github.com/kys111245-lang/fairy-game-rag/blob/main/src/vectorstore.py) · [문항별 검증](https://github.com/kys111245-lang/fairy-game-rag/blob/main/docs/evaluation.json) |
+
 ## 대표 프로젝트
 
 | 프로젝트 | 목적과 주요 내용 | 기술 / 기여 범위 |
