@@ -8,6 +8,34 @@
 - 관심 분야: AI 활용 서비스, 웹 프로토타입, 데이터 분석
 - **멋쟁이사자처럼 2026 AI 바이브톤 우수상** — 4인 팀 웹서비스 ‘슬쩍’
 
+## 기술 스택
+
+**AI · 검색 증강 생성**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-264653?style=for-the-badge&logo=langgraph&logoColor=white)
+![Chroma](https://img.shields.io/badge/Chroma-733F83?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/Streamlit-9D272E?style=for-the-badge&logo=streamlit&logoColor=white)
+
+[Fairy · 검색과 답변을 잇는 과정](https://github.com/kys111245-lang/fairy-game-rag/blob/main/docs/design/pipeline.md) — 선택한 게임의 자료를 검색하고, 답변에 인용한 원문 링크를 표시합니다.
+
+**웹 프론트엔드**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Vue.js](https://img.shields.io/badge/Vue.js-286349?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-5743AD?style=for-the-badge&logo=vite&logoColor=white)
+
+[myGumi · Vue 화면 코드](https://github.com/kys111245-lang/myGumi/blob/main/src/App.vue) — 지역 정보를 탐색하고, 고른 일정을 브라우저에 저장합니다.
+
+**데이터 분석 · 시각화**
+
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-235B78?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-315E75?style=for-the-badge)
+
+[기후·상권 매출 분석 · Python 분석 코드](https://github.com/kys111245-lang/climate-sales-resilience/blob/main/rain_model.py) — 강수 전후의 매출을 비교하고, 매출이 회복되기까지 걸린 기간을 계산합니다.
+
 ## 프로젝트 미리보기
 
 | [Vwego · 일행 차량의 경로 공유](https://github.com/kys111245-lang/Car-pairing_Vwego) | [Fairy · 근거를 보여 주는 게임 검색](https://github.com/kys111245-lang/fairy-game-rag) |
