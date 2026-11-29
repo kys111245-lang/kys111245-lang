@@ -12,6 +12,8 @@
 
 | 프로젝트 | 목적과 주요 내용 | 기술 / 기여 범위 |
 | --- | --- | --- |
+| [Vwego · 차량 동행 앱](https://github.com/kys111245-lang/Car-pairing_Vwego) | 일행 차량이 목적지 변경을 수락하고, 새 목적지 주변 주차장 후보를 확인 | 현대자동차그룹 공모전 팀 프로젝트 · Pleos, Kotlin, Python, 로컬 AI · 실제 에뮬레이터 화면 수록 |
+| [Fairy · 모바일 게임 RAG](https://github.com/kys111245-lang/fairy-game-rag) | 스토어 120개 항목을 수집하고, 선택한 게임에 대해 근거 링크와 함께 답변 | SSAFY AI 코어 프로젝트 · Chroma, LangGraph, Streamlit · 동일 질문 5개의 RAG 전후 비교 |
 | [슬쩍](https://github.com/kys111245-lang/sseuljjeok) | 자녀의 고민을 부모와 대화할 수 있는 질문으로 연결 | 생성형 AI 기반 프론트엔드 프로토타입·화면 구성·기능 추가. 팀 통합 소스와 개인 역할 구분 |
 | [myGumi](https://github.com/kys111245-lang/myGumi) | 구미·경북 지역 정보 탐색, 일정·날씨·게시판 웹앱 | Vue, Vite, JSON, localStorage. [화면 보기](https://kys111245-lang.github.io/myGumi/) |
 | [기후·상권 매출 분석](https://github.com/kys111245-lang/climate-sales-resilience) | 강수와 매출의 관계, 결측과 회복 판정 검토 | Python, pandas, NumPy, Matplotlib. 공개 가능한 분석 코드와 합성 입력 테스트 |
